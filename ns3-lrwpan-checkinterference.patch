@@ -1,0 +1,11 @@
+--- a/src/lr-wpan/model/lr-wpan-phy.cc
++++ b/src/lr-wpan/model/lr-wpan-phy.cc
+@@ -493,7 +493,7 @@
+     Ptr<LrWpanSpectrumSignalParameters> currentRxParams = m_currentRxPacket.first;
+ 
+     // We are currently receiving a packet.
+-    if (m_trxState == IEEE_802_15_4_PHY_BUSY_RX)
++    if (m_trxState == IEEE_802_15_4_PHY_BUSY_RX && currentRxParams)
+     {
+         // NS_ASSERT (currentRxParams && !m_currentRxPacket.second);
+ 

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "DATTC-H: simulation code and data for hybrid indicator-evidence trust in RPL networks"
+authors:
+  - family-names: Al-Rousan
+    given-names: Thamer
+  - family-names: Almourish
+    given-names: Mohammed Hashem
+  - family-names: Alhejoj
+    given-names: Ali N.
+  - family-names: Darwish
+    given-names: Ibrahim M.
+  - family-names: Mamdouh
+    given-names: Loay
+license: MIT
+repository-code: "https://github.com/imsaad73-hub/DATTC"

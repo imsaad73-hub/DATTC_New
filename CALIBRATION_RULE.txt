@@ -1,0 +1,6 @@
+Pre-specified before any calibration run (2026-12-22):
+- Proposed scheme: hybrid (scheme=hyb) with evidence-aware forgiveness (forgive=1, half-life 30 s, fixed a priori, not tuned).
+- Calibration seeds: 31-40 (never used in any other experiment). Configuration: 50 nodes, 20% malicious, all five attacks, Random Waypoint 1-5 m/s, 600 s.
+- Grid: hybThr in {0.30, 0.25, 0.20, 0.15}.
+- Rule: choose the threshold with the highest mean recall among those whose mean false-positive rate is <= 0.15; ties -> higher threshold. If none meets 0.15, choose the one with the lowest mean FPR.
+- The chosen threshold is then used unchanged in every test experiment (seeds 1-30 and others).
